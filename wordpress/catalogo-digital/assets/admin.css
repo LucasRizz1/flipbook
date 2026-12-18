@@ -1,0 +1,67 @@
+.cdig-wrap { max-width: 1280px; }
+
+.cdig-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(300px, 1fr);
+  gap: 20px;
+  align-items: start;
+  margin-top: 16px;
+}
+
+@media (max-width: 1100px) {
+  .cdig-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+.cdig-card {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #dcdcde;
+  border-radius: 8px;
+  padding: 4px 20px 16px;
+  margin-top: 20px;
+  overflow-wrap: anywhere;
+}
+
+.cdig-card input[type="text"],
+.cdig-card input[type="url"],
+.cdig-card input[type="file"],
+.cdig-card select,
+.cdig-card textarea { max-width: 100%; }
+
+/* tabela de catálogos: em tela estreita, rola de lado em vez de estourar a página */
+.cdig-books { overflow-x: auto; }
+
+.cdig-grid .cdig-card { margin-top: 0; }
+.cdig-card h2 { font-size: 15px; margin: 16px 0 12px; }
+.cdig-empty { color: #646970; font-style: italic; }
+
+.cdig-books table { border-radius: 6px; overflow: hidden; }
+.cdig-books td { vertical-align: middle; }
+.cdig-col-cover { width: 46px; }
+.cdig-col-cover img { display: block; width: 40px; height: auto; box-shadow: 0 1px 3px rgba(0, 0, 0, .25); background: #fff; }
+.cdig-id { color: #646970; font-size: 12px; margin-top: 3px; }
+.cdig-actions { white-space: nowrap; text-align: right; }
+.cdig-actions .button { margin-right: 4px; }
+.cdig-del { display: inline-block; margin-left: 6px; }
+
+.cdig-label { display: block; font-weight: 600; margin-bottom: 4px; }
+.cdig-upload .description { display: block; margin-top: 4px; }
+.cdig-replace { color: #996800; background: #fcf9e8; border-left: 3px solid #dba617; padding: 6px 10px; }
+.cdig-replace[hidden] { display: none; }
+
+.cdig-progress { margin-top: 8px; }
+.cdig-progress[hidden] { display: none; }
+.cdig-bar { height: 8px; border-radius: 99px; background: #f0f0f1; overflow: hidden; }
+.cdig-bar i { display: block; height: 100%; width: 0; background: #2271b1; border-radius: 99px; transition: width .25s ease; }
+.cdig-status { display: block; margin-top: 6px; font-size: 13px; color: #50575e; }
+.cdig-progress.is-ok .cdig-bar i { background: #00a32a; }
+.cdig-progress.is-ok .cdig-status { color: #00731d; font-weight: 600; }
+.cdig-progress.is-error .cdig-status { color: #b32d2e; font-weight: 600; }
+
+.cdig-slug { width: 160px; margin: 0 2px; }
+.cdig-lang label, .cdig-pdf label { display: inline-block; min-width: 210px; }
+.cdig-pdf label { min-width: 90px; }
+.cdig-lang select { min-width: 280px; }
+
+.cdig-help ul { list-style: disc; padding-left: 20px; }
+.cdig-help li { margin-bottom: 8px; line-height: 1.6; }
